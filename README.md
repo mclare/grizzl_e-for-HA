@@ -172,12 +172,11 @@ If you are not comfortable using the command line, you can use a graphical HTTP 
 - **URL:** `http://<EVSE_IP>/main`
 - **Body:** (empty)
 - **Authentication:**
-- Type: **Basic Authentication**
-- Username: your EVSE username
-- Password: your EVSE password
-
+    - Type: **Basic Authentication**
+    - Username: your EVSE username
+    - Password: your EVSE password
 - **Headers:**
-- No custom headers are required when using Basic Auth (the tool will add them automatically)
+    - No custom headers are required when using Basic Auth (the tool will add them automatically)
 
 #### Expected result
 
