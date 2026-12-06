@@ -127,7 +127,7 @@ If you set up a Grizzl-E Duo with 2 ports, the per-port entities (all except Tem
 
 ## Troubleshooting: Verify EVSE Connectivity Outside of Home Assistant
 
-If the integration fails, and the integration is running in Home Assistant, but cannot connect to the Grizzl-E EVSE, first verify that you can access your Grizzl-E EVSE over the network **without** Home Assistant involved.
+If the integration is set up with a Local connection but can't connect to the Grizzl-E EVSE, first verify that you can access your Grizzl-E EVSE over the network **without** Home Assistant involved.
 
 This check helps confirm that your network, credentials, and the EVSE are working correctly before adding any Home Assistant complexity.
 
