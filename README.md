@@ -66,7 +66,7 @@ This integration provides the following features:
 2. Click "+ Add Integration"
 3. Search for "Grizzl-E EV"
 4. Choose how to connect:
-    - **Local**: enter the IP address or hostname of your EVSE, then the username and password (default is usually admin/admin)
+    - **Local**: enter the IP address or hostname of your EVSE, then the Page Access username and password you set on the charger (see the Security Note above).
     - **Grizzl-E Connect cloud (email and password)**: sign in with your Grizzl-E Connect app account. If the account has more than one charger, pick one; add the integration again for each other charger.
 
 Existing local setups keep working unchanged. The polling interval can be changed under the integration's **Configure** button; cloud connections default to 30 seconds and can't go below 10.
