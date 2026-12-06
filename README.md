@@ -12,7 +12,7 @@ It can connect to a charger in two ways:
 
 This integration works with most WiFi enabled Grizzl-E chargers (the Connect and Ultimate lines).
 
-This integration is not affiliated with United Chargers or Grizzl-E (but is also made in Ontario, Canada). Please consult [United Charger's User Manuals](https://grizzl-e.com/user-manuals) can learn more about operating Grizzl-E EVSEs.
+This integration is not affiliated with United Chargers or Grizzl-E (but is also made in Ontario, Canada). Consult [United Chargers' user manuals](https://grizzl-e.com/user-manuals) to learn more about operating Grizzl-E EVSEs.
 
 
 
