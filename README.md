@@ -114,7 +114,7 @@ Sensors:
 - **Session Time**: Length of the current session (s)
 - **Total Energy**: Total energy used (kWh)
 - **Temperature 1/2**: Temperature sensors (°C)
-- **State**:  state (Ready/Connected/Charging)
+- **State**: state (Ready/Connected/Charging)
 - **Pilot State**: EV connection status
 - **RSSI**: WiFi signal strength (dBm)
 - **EVSE Version** and **WiFi Version**: Firmware versions
