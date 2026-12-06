@@ -123,6 +123,8 @@ Binary sensors:
 - **Session Started**
 - **Pilot Connected**: on while a vehicle is connected
 
+If you set up a Grizzl-E Duo with 2 ports, the per-port entities (all except Temperature 1/2, RSSI and the versions) get a "Port 1" / "Port 2" suffix.
+
 ## Troubleshooting: Verify EVSE Connectivity Outside of Home Assistant
 
 If the integration fails, and the integration is running in Home Assistant, but cannot connect to the Grizzl-E EVSE, first verify that you can access your Grizzl-E EVSE over the network **without** Home Assistant involved.
