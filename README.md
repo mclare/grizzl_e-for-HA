@@ -106,15 +106,22 @@ If the cloud stops accepting the saved credentials, Home Assistant asks you to s
 
 ## Available Sensors (local)
 
+Sensors:
 - **Current**: Current charging current (A)
 - **Voltage**: Line voltage (V)
 - **Power**: Current power draw (W)
 - **Session Energy**: Energy used in current session (kWh)
+- **Session Time**: Length of the current session (s)
 - **Total Energy**: Total energy used (kWh)
 - **Temperature 1/2**: Temperature sensors (°C)
 - **State**:  state (Ready/Connected/Charging)
 - **Pilot State**: EV connection status
 - **RSSI**: WiFi signal strength (dBm)
+- **EVSE Version** and **WiFi Version**: Firmware versions
+
+Binary sensors:
+- **Session Started**
+- **Pilot Connected**: on while a vehicle is connected
 
 ## Troubleshooting: Verify EVSE Connectivity Outside of Home Assistant
 
