@@ -1,6 +1,6 @@
 # Grizzl-E EV  Home Assistant Integration
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/custom-components/hacs)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Home%20Assistant-Marketplace-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/mclare/grizzl_e-for-HA/python-package.yml)
 [![GitHub release](https://img.shields.io/github/release/mclare/grizzl_e-for-HA.svg)](https://github.com/mclare/grizzl_e-for-HA/releases)
 
@@ -33,30 +33,30 @@ This integration provides the following features:
 
 ## Installation
 
-### HACS (Recommended)
+### Marketplace (Home Assistant 2026.11 or newer, recommended)
+
+1. Go to **Settings > Marketplace**
+2. Search for "Grizzl-E" and open **Grizzl-E EV Charger**
+3. Select **Install**, and select **Install** again
+4. Continue with [Configuration](#configuration).
+
+### HACS (Home Assistant 2026.10 or older)
+
+> [!NOTE]
+> HACS can't be installed on Home Assistant 2026.11 or newer; use the Marketplace installation method above.
 
 1. Make sure [HACS](https://hacs.xyz/) is installed and working
-2. Go to HACS → Integrations
-3. Click the three dots in the top right corner
-4. Select "Custom repositories"
-5. Add this repository URL: `https://github.com/mclare/grizzl_e-for-HA`
-6. Select category: "Integration"
-7. Click "Add"
-8. Find "Grizzl-E EV" in the list and click "Install"
-9. Restart Home Assistant
-10. Go to Settings > Devices & Services
-11. Click "+ Add Integration" and search for "Grizzl-E EV"
-12. Follow the setup wizard to configure your 
+2. Open HACS, search for "Grizzl-E" and open **Grizzl-E EV Charger**
+3. Select **Install**, and select **Install** again
+4. Restart Home Assistant
+5. Continue with [Configuration](#configuration)
 
 ### Manual Installation
 
 1. Download the latest release from the [Releases](https://github.com/mclare/grizzl_e-for-HA/releases) page
-2. Extract the `grizzle_e` folder from the archive
-3. Copy the `grizzle_e` folder to your `custom_components` directory in your Home Assistant config
-4. Restart Home Assistant
-5. Go to Settings > Devices & Services
-6. Click "+ Add Integration" and search for "Grizzl-E EV "
-7. Follow the setup wizard to configure your 
+2. Extract the archive and copy its `custom_components/grizzl_e` folder into the `custom_components` folder of your Home Assistant config, creating that folder if it doesn't exist
+3. Restart Home Assistant
+4. Continue with [Configuration](#configuration)
 
 ## Configuration
 
