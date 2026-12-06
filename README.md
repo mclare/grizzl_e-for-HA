@@ -53,7 +53,7 @@ This integration provides the following features:
 
 ### Manual Installation
 
-1. Download the latest release from the [Releases](https://github.com/mclare/grizzl_e-for-HA/releases) page
+1. Download the **Source code (zip)** of the latest release from the [Releases](https://github.com/mclare/grizzl_e-for-HA/releases) page
 2. Extract the archive and copy its `custom_components/grizzl_e` folder into the `custom_components` folder of your Home Assistant config, creating that folder if it doesn't exist
 3. Restart Home Assistant
 4. Continue with [Configuration](#configuration)
