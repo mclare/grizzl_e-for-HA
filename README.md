@@ -69,7 +69,7 @@ This integration provides the following features:
     - **Local**: enter the IP address or hostname of your EVSE, then the Page Access username and password you set on the charger (see the Security Note above). Then pick the number of ports: 1, or 2 for a Grizzl-E Duo.
     - **Grizzl-E Connect cloud (email and password)**: sign in with your Grizzl-E Connect app account. If the account has more than one charger, pick one; add the integration again for each other charger.
 
-Existing local setups keep working unchanged. The polling interval can be changed under the integration's **Configure** button; cloud connections default to 30 seconds and can't go below 10.
+Existing local setups keep working unchanged. The polling interval can be changed under the integration's **Configure** button: local connections default to 5 seconds, cloud connections default to 30 seconds and can't go below 10.
 
 ### Grizzl-E Connect cloud
 
