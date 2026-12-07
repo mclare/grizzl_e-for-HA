@@ -1,6 +1,6 @@
-# Grizzl-E EV  Home Assistant Integration
+# Grizzl-E EV Home Assistant Integration
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/custom-components/hacs)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Home%20Assistant-Marketplace-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/mclare/grizzl_e-for-HA/python-package.yml)
 [![GitHub release](https://img.shields.io/github/release/mclare/grizzl_e-for-HA.svg)](https://github.com/mclare/grizzl_e-for-HA/releases)
 
@@ -12,14 +12,14 @@ It can connect to a charger in two ways:
 
 This integration works with most WiFi enabled Grizzl-E chargers (the Connect and Ultimate lines).
 
-This integration is not affiliated with United Chargers or Grizzl-E (but is also made in Ontario, Canada). Please consult [United Charger's User Manuals](https://grizzl-e.com/user-manuals) can learn more about operating Grizzl-E EVSEs.
+This integration is not affiliated with United Chargers or Grizzl-E (but is also made in Ontario, Canada). Consult [United Chargers' user manuals](https://grizzl-e.com/user-manuals) to learn more about operating Grizzl-E EVSEs.
 
 
 
 ## ⚠️ Security Note
-Did you know that your United Chargers Grizzl-E WiFi enabled EVSE has a web interface that is by default unauthenticated? If you haven't visited the Grizzl-E web interface, referred to in the user manuals as [Page Access](https://ecommerce-space.nyc3.digitaloceanspaces.com/Operation_Manual_V4_0_d5c730c075.pdf#Grizzl-EUltimate_OperationManual_V4.0.indd%3AAnchor%203%3A3092), and set a password, you should do that right away. This integration assumes a username and password has been set.
+Did you know that your United Chargers Grizzl-E WiFi enabled EVSE has a web interface that is by default unauthenticated? If you haven't visited the Grizzl-E web interface, referred to in the user manuals as [Page Access](https://ecommerce-space.nyc3.digitaloceanspaces.com/Operation_Manual_V4_0_d5c730c075.pdf#Grizzl-EUltimate_OperationManual_V4.0.indd%3AAnchor%203%3A3092), and set a password, you should do that right away. This integration assumes a username and password have been set.
 
-Even once a username and password is set, users should ensure that their EVSE is properly secured on their network from the rest of the internet.
+Even once a username and password are set, users should ensure that their EVSE is properly secured on their network from the rest of the internet.
 
 ## Features
 
@@ -33,30 +33,30 @@ This integration provides the following features:
 
 ## Installation
 
-### HACS (Recommended)
+### Marketplace (Home Assistant 2026.11 or newer, recommended)
+
+1. Go to **Settings > Marketplace**
+2. Search for "Grizzl-E" and open **Grizzl-E EV Charger**
+3. Select **Install**, and select **Install** again
+4. Continue with [Configuration](#configuration).
+
+### HACS (Home Assistant 2026.10 or older)
+
+> [!NOTE]
+> HACS can't be installed on Home Assistant 2026.11 or newer; use the Marketplace installation method above.
 
 1. Make sure [HACS](https://hacs.xyz/) is installed and working
-2. Go to HACS → Integrations
-3. Click the three dots in the top right corner
-4. Select "Custom repositories"
-5. Add this repository URL: `https://github.com/mclare/grizzl_e-for-HA`
-6. Select category: "Integration"
-7. Click "Add"
-8. Find "Grizzl-E EV" in the list and click "Install"
-9. Restart Home Assistant
-10. Go to Settings > Devices & Services
-11. Click "+ Add Integration" and search for "Grizzl-E EV"
-12. Follow the setup wizard to configure your 
+2. Open HACS, search for "Grizzl-E" and open **Grizzl-E EV Charger**
+3. Select **Install**, and select **Install** again
+4. Restart Home Assistant
+5. Continue with [Configuration](#configuration)
 
 ### Manual Installation
 
-1. Download the latest release from the [Releases](https://github.com/mclare/grizzl_e-for-HA/releases) page
-2. Extract the `grizzle_e` folder from the archive
-3. Copy the `grizzle_e` folder to your `custom_components` directory in your Home Assistant config
-4. Restart Home Assistant
-5. Go to Settings > Devices & Services
-6. Click "+ Add Integration" and search for "Grizzl-E EV "
-7. Follow the setup wizard to configure your 
+1. Download the **Source code (zip)** of the latest release from the [Releases](https://github.com/mclare/grizzl_e-for-HA/releases) page
+2. Extract the archive and copy its `custom_components/grizzl_e` folder into the `custom_components` folder of your Home Assistant config, creating that folder if it doesn't exist
+3. Restart Home Assistant
+4. Continue with [Configuration](#configuration)
 
 ## Configuration
 
@@ -66,10 +66,10 @@ This integration provides the following features:
 2. Click "+ Add Integration"
 3. Search for "Grizzl-E EV"
 4. Choose how to connect:
-    - **Local**: enter the IP address or hostname of your EVSE, then the username and password (default is usually admin/admin)
+    - **Local**: enter the IP address or hostname of your EVSE, then the Page Access username and password you set on the charger (see the Security Note above). Then pick the number of ports: 1, or 2 for a Grizzl-E Duo.
     - **Grizzl-E Connect cloud (email and password)**: sign in with your Grizzl-E Connect app account. If the account has more than one charger, pick one; add the integration again for each other charger.
 
-Existing local setups keep working unchanged. The polling interval can be changed under the integration's **Configure** button; cloud connections default to 30 seconds and can't go below 10.
+Existing local setups keep working unchanged. The polling interval can be changed under the integration's **Configure** button: local connections default to 5 seconds, cloud connections default to 30 seconds and can't go below 10.
 
 ### Grizzl-E Connect cloud
 
@@ -106,19 +106,28 @@ If the cloud stops accepting the saved credentials, Home Assistant asks you to s
 
 ## Available Sensors (local)
 
+Sensors:
 - **Current**: Current charging current (A)
 - **Voltage**: Line voltage (V)
 - **Power**: Current power draw (W)
 - **Session Energy**: Energy used in current session (kWh)
+- **Session Time**: Length of the current session (s)
 - **Total Energy**: Total energy used (kWh)
 - **Temperature 1/2**: Temperature sensors (°C)
-- **State**:  state (Ready/Connected/Charging)
+- **State**: state (Ready/Connected/Charging)
 - **Pilot State**: EV connection status
 - **RSSI**: WiFi signal strength (dBm)
+- **EVSE Version** and **WiFi Version**: Firmware versions
+
+Binary sensors:
+- **Session Started**
+- **Pilot Connected**: on while a vehicle is connected
+
+If you set up a Grizzl-E Duo with 2 ports, the per-port entities (all except Temperature 1/2, RSSI and the versions) get a "Port 1" / "Port 2" suffix.
 
 ## Troubleshooting: Verify EVSE Connectivity Outside of Home Assistant
 
-If the integration fails, and the integration is running in Home Assistant, but cannot connect to the Grizzl-E EVSE, first verify that you can access your Grizzl-E EVSE over the network **without** Home Assistant involved.
+If the integration is set up with a Local connection but can't connect to the Grizzl-E EVSE, first verify that you can access your Grizzl-E EVSE over the network **without** Home Assistant involved.
 
 This check helps confirm that your network, credentials, and the EVSE are working correctly before adding any Home Assistant complexity.
 
@@ -163,12 +172,11 @@ If you are not comfortable using the command line, you can use a graphical HTTP 
 - **URL:** `http://<EVSE_IP>/main`
 - **Body:** (empty)
 - **Authentication:**
-- Type: **Basic Authentication**
-- Username: your EVSE username
-- Password: your EVSE password
-
+    - Type: **Basic Authentication**
+    - Username: your EVSE username
+    - Password: your EVSE password
 - **Headers:**
-- No custom headers are required when using Basic Auth (the tool will add them automatically)
+    - No custom headers are required when using Basic Auth (the tool will add them automatically)
 
 #### Expected result
 
