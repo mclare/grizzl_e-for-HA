@@ -1,3 +1,4 @@
 # Development requirements
 pytest
 pytest-homeassistant-custom-component
+tzdata
